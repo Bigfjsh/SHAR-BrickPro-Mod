@@ -1,6 +1,13 @@
 # TSCartoon
 
 **Experimental renderer for The Simpsons: Hit & Run on TrimUI Brick Pro (StockOS, AArch64).** This unofficial mod requires a compatible native port that you already own. The release contains the renderer, a PC installer and launch scripts. No game executable, art, music, video, translations, save files or device credentials are included.
+## ❤️ Support the Project
+
+If you enjoy playing the game, consider buying me a coffee
+
+| 🇻🇳 Bank Transfer | 🌎 PayPal | ☕ Gank |
+| :---: | :---: | :---: |
+| <img src="assets/donate/bank.png" width="150"> | <img src="assets/donate/paypal.png" width="150"> | <img src="assets/donate/gank.png" width="150"> |
 
 ## v0.1.0-alpha.2
 
