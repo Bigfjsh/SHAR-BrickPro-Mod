@@ -18,7 +18,7 @@ sha = lambda b: hashlib.sha256(b).hexdigest()
 files["payload.sha256"] = "".join(
     f"{sha(files[n])}  {n}\n" for n in ["launch.sh","run.sh","post.frag","render.so"]
 ).encode()
-out = Path("dist/TSCartoon-v0.1.0-alpha.1.zip")
+out = Path("dist/TSCartoon-v0.1.0-alpha.2.zip")
 out.parent.mkdir(exist_ok=True)
 with zipfile.ZipFile(out, "w") as z:
     for name, data in sorted(files.items()):
